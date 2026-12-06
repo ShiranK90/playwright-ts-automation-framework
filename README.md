@@ -55,7 +55,7 @@ npx playwright show-report
  
 - [x] Project scaffolded with Playwright and TypeScript
 - [x] GitHub Actions workflow running tests on push and pull requests
-- [ ] Real UI tests for SauceDemo: login and inventory
+- [x] Real UI tests for SauceDemo: login and inventory
 - [ ] Page Object Model
 - [ ] Custom fixtures
 - [ ] API tests
